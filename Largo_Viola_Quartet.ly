@@ -53,7 +53,7 @@ global = {
 violaI = {
   \clef alto
   % 1–6
-  g'2\pp fes'2 | g'2 fes'2 | ees'2\crescT aes'2 | g'2.\f\fermata\dimT r4 |
+  g'2\pp fes'2 | g'2 fes'2 | ees'2\crescT aes'2 | g'2.\f\fermata\> r4 |
   e''4.\pp e''8 e''2~ | e''8 d''8 e''2. |
   % 7–11
   e''2( c''2) | b'1 | c''1 | c''4( g'4~ g'2) |
@@ -85,8 +85,8 @@ violaI = {
   e'8.\p g'16 g'4 e'8( d'8) c'4 | e'8.\crescT g'16 g'4 e'8( d'8) c'4 |
   e'8.\mp\dimT g'16 g'4 e'8. g'16 g'4 | e'8. g'16 g'2.~\pp |
   % 46–53  (c-Moll)
-  g'2 f'2 | g'2 f'2 | d'4\crescT ees'2 d'4 | g'2\mp\dimT g'2 |
-  g'2\pp f'2 | g'2 f'2 | ees'2\crescT ees'2 | ees'1\mp\dimT |
+  g'2 f'2 | g'2 f'2 | d'4\crescT ees'2 d'4 | g'2\mp\> g'2 |
+  g'2\pp f'2 | g'2 f'2 | ees'2\crescT ees'2 | ees'1\mp\> |
   % 54–58
   c'2\pp d'4( ees'4) | g'4\crescT f'2 aes'4~ | aes'4\mp g'4~ g'8 f'4 ees'8 |
   ees'4\dimT d'4 f'8.[ ees'32 f'32] ees'8[ d'8] | ees'16\pp c'8.~ c'2. |
@@ -138,7 +138,7 @@ violaI = {
 violaII = {
   \clef alto
   % 1–6
-  ees'2\pp e'2 | ees'2 e'2 | ees'2\crescT f'2 | g'2.\f\fermata\dimT r4 |
+  ees'2\pp e'2 | ees'2 e'2 | ees'2\crescT f'2 | g'2.\f\fermata\> r4 |
   c''4.\pp c''8 c''2~ | c''8 b'8 c''2. |
   % 7–11
   c''2( g'2) | g'1 | g'2( aes'2) | f'2( e'2) |
@@ -169,11 +169,11 @@ violaII = {
   \tuplet 3/2 { ees'8\mp d' c' } c'4~ c'8 ees'8 d'8( c'8) |
   \tuplet 3/2 { ees'8 d' c' } c'4~ c'8 ees'8 d'8( c'8) |
   \tuplet 3/2 { bes8\crescT g bes } c'4 aes16( c' bes aes) bes4 |
-  g4\f\dimT \tuplet 3/2 { bes8 g bes } c'2 |
+  g4\f \tuplet 3/2 { bes8 g bes }\> c'2 |
   \tuplet 3/2 { ees'8\mp d' c' } c'4~ c'8 ees'8 d'8( c'8) |
   \tuplet 3/2 { ees'8 d' c' } c'4~ c'8 ees'8 d'8( c'8) |
   c'16(\crescT ees') g' g' g'4~ g'8 f'8 \tuplet 5/4 { ees'16 f' aes' g' f' } |
-  c''1\f\dimT |
+  c''1\f\> |
   % 54–58
   c'1\pp | ees'4\crescT des'2 f'4~ | f'4\mp ees'4~ ees'8 d'4 c'8 |
   c'2.\dimT b4 | c'16\pp g8.~ g2. |
@@ -219,7 +219,7 @@ violaII = {
 violaIII = {
   \clef alto
   % 1–6
-  bes2\pp a2 | bes2 c'2 | c'2\crescT c'4 d'4 | e'2.\f\fermata\dimT r4 |
+  bes2\pp a2 | bes2 c'2 | c'2\crescT c'4 d'4 | e'2.\f\fermata\> r4 |
   g'4.\pp g'8 g'2~ | g'8 g'8 g'2. |
   % 7–11
   e'8.\mp g'16 g'4 e'8. d'16 c'4 | d'8. e'16 g'8. e'16 d'2 |
@@ -245,9 +245,9 @@ violaIII = {
   % 42–45
   c'2( g2) | c'2( g2) | g1~ | g4 r4 r2 |
   % 46–53  (c-Moll)
-  c'2\pp aes2 | c'2 aes2 | g2\crescT f4 bes4 | ees'2\mp\dimT ees'2 |
+  c'2\pp aes2 | c'2 aes2 | g2\crescT f4 bes4 | ees'2\mp\> ees'2 |
   c'2\pp aes2 | c'2 aes2 | c'4\crescT bes4 aes2 |
-  \tuplet 3/2 { c8\mp\dimT g c' } \tuplet 3/2 { ees'8 g' c'' } c''2 |
+  \tuplet 3/2 { c8\mp\> g c' } \tuplet 3/2 { ees'8 g' c'' } c''2 |
   % 54–58
   g2\pp aes4( g4) | aes1(\crescT | aes4)\mp g2~ g8 aes8 |
   aes4\dimT f4 aes4 g4 | g16\pp ees8.~ ees2. |
@@ -283,7 +283,7 @@ violaIII = {
 violaIV = {
   \clef alto
   % 1–6
-  ees2\pp des2 | ees2 c2 | aes2\crescT f2 | c2.\f\fermata\dimT r4 |
+  ees2\pp des2 | ees2 c2 | aes2\crescT f2 | c2.\f\fermata\> r4 |
   c'4.\pp c'8 c'2~ | c'8 g8 c2. |
   % 7–11
   c1 | c1 | c2( e2) | f4( g4) c2 | f1~\pp |
@@ -305,7 +305,7 @@ violaIV = {
   c'1) | c1~ | c1~ | c4 r4 r2 |
   % 46–53  (c-Moll)
   R1 | R1 | R1 | r2 c'2\pp | R1 | R1 | g'2(\pp\crescT c''2) |
-  c''2(\mp\dimT \tuplet 3/2 { c''8) g' ees' } \tuplet 3/2 { c'8 g c } |
+  c''2(\mp\> \tuplet 3/2 { c''8) g' ees' } \tuplet 3/2 { c'8 g c } |
   % 54–58
   r8\pp^\markup { \italic "pizz." } ees8 g8 c8 f8 aes8 g8 c8 |
   f8\crescT aes8 des'8 ees'8 f'8 des'8 c'8 b8 |
